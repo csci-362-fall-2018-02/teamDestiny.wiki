@@ -1,6 +1,3 @@
-Team Destiny
-Final Report
-Chapter 1
 
 	The Project we chose to work on was the Binary Orb game. The Binary Orb game was built for those with limited mobility by the Project Possibility group. has been successfully compiled and is now running for the most part correctly. Right away we could spot a number of issues, which will actually gives us a few choices on what we want to work on. Several bugs exist and will allow us to test a number of different issues.
    The main issue we face at the moment is the sound files. The sound is currently not working with our build and that code had to be commented out in order for the game to run. We are looking at what can be done to fix this code in order for the game to be more enjoyable as sound in a game would certainly be preferable if we can make it possible.
