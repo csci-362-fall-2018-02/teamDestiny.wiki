@@ -6,7 +6,7 @@ Final Report
 
 Chapter 2
 
-We have now started to test the Binary Orb game. While there will be many more tests to come, there are currently five we will begin focusing on. These will mainly focus on player gameplay and experience. We want to make sure the game follows its own rules and performs adequately enough to be played by the user before we fine tune anything.
+These are the use cases we will be testing for the Binary Orb games. We will run twenty-five tests for this project. These will mainly focus on player gameplay and experience. We want to make sure the game follows its own rules and performs adequately enough to be played by the user before we fine tune anything.
 
 1. **Boundaries**
 
@@ -27,3 +27,11 @@ We have now started to test the Binary Orb game. While there will be many more t
 5. **Token Radius**
 
 	The pick-up radius of the tokens that the player collects throughout the game needs to be properly tested and tuned. We need to test that the tokens of course respond correctly to the player object and also that each token is possible to obtain.
+
+6. **Wall Bouncing**
+
+        The player object should bounce off the boundaries after hitting it and the amount of velocity of the bounce off should be properly tested. We need to test if the player object does bounce off of a boundary and if the velocity change is reasonable.
+
+7. **Velocity Changing**
+
+        The player object should change its velocity based on its current velocity and the velocity being added by player input. To test this would involve changing the direction of the player object mid-movement and seeing if this will change the velocity in a proper way. 
