@@ -35,3 +35,35 @@ These are the use cases we will be testing for the Binary Orb games. We will run
 7. **Velocity Changing**
 
         The player object should change its velocity based on its current velocity and the velocity being added by player input. To test this would involve changing the direction of the player object mid-movement and seeing if this will change the velocity in a proper way. 
+
+8. **Game Menu to Start**
+       
+        The player should be able to get to the start of the game from the game menu by pressing the space key. The testing will involve seeing if the game responds to the pressing of a space bar on the menu screen by starting the game.
+
+9. **Successfully show the win or lose screen**
+
+        The game should show the player the win screen when the player beats the final level. The game should show the lose screen if the player loses all of its health. The test will complete the game and see if the game shows the win screen and lose the game and see in the game shows the lose screen.
+
+10. **Verify game size while running**
+
+    The game should take up a certain amount of RAM when running. Testing will involve looking at the RAM the game when a simulated player is playing the game.
+
+11. **Verify game size while idle**
+
+      The game should take up a certain amount of RAM when not being played. The test will leave the game idle and look at the RAM the game is using.
+
+12. **Check for interupptions from other applications**
+ 
+       The game should respond to the start of a new application in a way that dose not cause an error. The test will send out a signal for a new program opening and record the games response.
+
+13. **Test accuracy of score**
+       
+        The game should display the player's score accuratley. The game will simulate a player playing the game a certian way and compare the expected score to the score being given by the game.
+
+14. **Format score is displayed**
+ 
+       The game will display the formated score. The test will see if the game show the player the format score in displayed.
+
+15. **Sound is synced properly**
+
+      The sounds in the game will play immediatly when triggered.
