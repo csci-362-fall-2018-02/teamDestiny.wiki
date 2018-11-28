@@ -40,9 +40,9 @@ These are the use cases we will be testing for the Binary Orb games. We will run
        
         The player should be able to get to the start of the game from the game menu by pressing the space key. The testing will involve seeing if the game responds to the pressing of a space bar on the menu screen by starting the game.
 
-9. **Successfully show the win or lose screen**
+9. **Successfully show the win screen**
 
-        The game should show the player the win screen when the player beats the final level. The game should show the lose screen if the player loses all of its health. The test will complete the game and see if the game shows the win screen and lose the game and see in the game shows the lose screen.
+        The game should show the player the win screen when the player beats the final level.  The test will complete the game and see if the game triggers the win screen.
 
 10. **Verify game size while running**
 
@@ -58,12 +58,24 @@ These are the use cases we will be testing for the Binary Orb games. We will run
 
 13. **Test accuracy of score**
        
-        The game should display the player's score accuratley. The game will simulate a player playing the game a certian way and compare the expected score to the score being given by the game.
+        The game should display the player's score accurately. The game will simulate a player playing the game a certain way and compare the expected score to the score being given by the game.
 
 14. **Format score is displayed**
  
-       The game will display the formated score. The test will see if the game show the player the format score in displayed.
+       The game will display the formatted score. The test will see if the game show the player the format score in displayed.
 
 15. **Sound is synced properly**
 
-      The sounds in the game will play immediatly when triggered.
+      The sounds in the game will play immediately when triggered. The test will see if the sound is played when triggered and see if the sound plays in specific time frame after the being triggered.
+
+16. **Title properly displayed**
+
+      When the game is loaded the title screen will display. After finished loading the test will look if the title screen is being displayed is triggered.
+
+17. **Loading time**
+
+     The game will load assests in as fast as possible. The test will time how long the game takes to load and see if it is less than or equal to the expected loading time.
+
+18. **Display the lose screen**
+
+      When the player losses the game, the game will display the lose screen. The test will simulate a player losing and see if the game triggers the lose screen. 
